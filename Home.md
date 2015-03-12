@@ -1,1 +1,1 @@
-Welcome to the cs-xiyoulinux wiki!
+手惨了，文档重写中。。。
