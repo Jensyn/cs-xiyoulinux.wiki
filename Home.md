@@ -40,3 +40,4 @@
 [林达意](https://github.com/lindayi) |5.1.0    | -          | [应用开发说明](#) |合并应用开发说明页
 [林达意](https://github.com/lindayi) |6.1.0    | -          | [应用部署与测试](https://github.com/Jensyn/cs-xiyoulinux/wiki/5-%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E4%B8%8E%E6%B5%8B%E8%AF%95) |完成应用部署与测试页
 [张永军](https://github.com/jensyn)  |6.2.0    | 2015-03-24 | [约定大于配置](https://github.com/Jensyn/cs-xiyoulinux/wiki/2-%E7%BA%A6%E5%AE%9A%E5%A4%A7%E4%BA%8E%E9%85%8D%E7%BD%AE) |添加自定义组件使用说明
+[张永军](https://github.com/jensyn)  |7.2.0    | 2015-03-24 | [平台开发接口](https://github.com/Jensyn/cs-xiyoulinux/wiki/4-%E5%B9%B3%E5%8F%B0%E5%BC%80%E5%8F%91%E6%8E%A5%E5%8F%A3) |添加CSDB接口类使用说明
