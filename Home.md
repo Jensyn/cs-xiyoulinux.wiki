@@ -13,10 +13,10 @@
 * PM: 项目经理
 * RD: 开发
 
-姓名  |届别|职责| 邮箱   
-------|----|----|------
-刘丹阳 |10| PD
-[林达意](https://github.com/lindayi)    | 11 | PM
+姓名  |届别|职责| 博客
+------|----|----|-------
+刘丹阳 |10| PDM
+[林达意](https://github.com/lindayi)    | 11 | PM | http://heylindayi.vipsinaapp.com/
 [耿进凯](https://github.com/xyjunco)    | 12 | PM
 [李力](https://github.com/Crabbit)      | 11 | RD
 李翔  | 11 | RD
@@ -26,7 +26,7 @@
 [任立翔](https://github.com/Glacier759) | 12 | RD
 [王铎熊](https://github.com/wangduoxiong) | 12 | RD
 [张森](https://github.com/qq538)        | 12 | RD
-[张永军](https://github.com/jensyn)     | 12 | RD | zhangyongjun369@gmail.com
+[张永军](https://github.com/jensyn)     | 12 | RD
 
 
 ###WIKI版本修订
